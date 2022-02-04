@@ -25,7 +25,7 @@ Get requests can be made by sending a JSON object in this format:
 **Parameters:**
 - card_id is an integer, the unique ID of that card.
 
-**Return:**
+## Return:
 A JSON object will be returned in the format:  
 ```
 {  
@@ -39,7 +39,7 @@ A JSON object will be returned in the format:
 }
 ```
 
-**Parameters:**  
+**Expanation:**  
 - question: a string indicating the question to be asked.  
 - answer1, answer2, answer3, answer4: strings indicating the possible answers to the question.  
 - correct_answer: an integer corresponding to the correct answer.  
@@ -54,7 +54,7 @@ A JSON object will be returned in the format:
     "answer2": "Object-Relational Mapping",
     "answer3": "Object-Rotational Mapping",
     "answer4": "Objective Relation Map",
-    "correct_answer": null,
-    "creator_id": 3
+    "correct_answer": 2,
+    "creator_id": 1
 }
 ```
